@@ -1,0 +1,23 @@
+[project]
+name = "assignment-july-08"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Muhammad Sajid Sheikh", email = "sajjalsajid@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=1.33.0",
+    "python-dotenv",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+dev = "assignment_july_08:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
